@@ -7,7 +7,8 @@ from sklearn.linear_model import LogisticRegression
 print("✅ Tous les modules sont importés avec succès par mettez votre nom !")
 
 # Mini test : graphique seaborn
-#df = pd.read_csv("TD1_IA.csv")
+df = pd.read_csv('TD1_IA.csv')
+df
 data = pd.DataFrame({
     "vitesse": np.random.normal(80, 15, 100),
     "danger": np.random.choice(["Safe", "danger"], 100)
